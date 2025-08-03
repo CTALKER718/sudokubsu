@@ -1,0 +1,9 @@
+C:\Users\AsusBook\source\repos\sudoku\sudoku\x64\Debug\sudoku.vcxproj.AssemblyReference.cache
+C:\Users\AsusBook\source\repos\sudoku\sudoku\x64\Debug\sudoku.MyForm.resources
+C:\Users\AsusBook\source\repos\sudoku\sudoku\x64\Debug\sudoku.vcxproj.GenerateResource.cache
+C:\Users\AsusBook\Desktop\Sudoku-WinForms-main\sudokubsu\sudoku\x64\Debug\sudoku.vcxproj.AssemblyReference.cache
+C:\Users\AsusBook\Desktop\Sudoku-WinForms-main\sudokubsu\sudoku\x64\Debug\sudoku.MyForm.resources
+C:\Users\AsusBook\Desktop\Sudoku-WinForms-main\sudokubsu\sudoku\x64\Debug\sudoku.vcxproj.GenerateResource.cache
+C:\Users\AsusBook\Desktop\sudokubsu\sudoku\x64\Debug\sudoku.vcxproj.AssemblyReference.cache
+C:\Users\AsusBook\Desktop\sudokubsu\sudoku\x64\Debug\sudoku.MyForm.resources
+C:\Users\AsusBook\Desktop\sudokubsu\sudoku\x64\Debug\sudoku.vcxproj.GenerateResource.cache
